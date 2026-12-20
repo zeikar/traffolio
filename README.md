@@ -3,7 +3,7 @@
 > **Your GitHub traffic history, stored in your own repository.**  
 > **No server. No database. Just GitHub.**
 
-GitHub's Traffic API only returns the last 14 days of views and clones. Traffolio runs on GitHub Actions, collects views and clones for your repositories every day, and stores the history as JSON in your own **private** repository, with a dashboard rendered right here in this README.
+GitHub's Traffic API only returns the last 14 days of views and clones. Traffolio runs on GitHub Actions, collects views and clones (plus stars, referrers and release downloads) for your repositories every day, and stores the history as JSON in your own **private** repository, with a dashboard rendered right here in this README.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.png">
@@ -11,6 +11,8 @@ GitHub's Traffic API only returns the last 14 days of views and clones. Traffoli
 </picture>
 
 <!-- TRAFFOLIO:START -->
+**[Use this template](https://github.com/zeikar/traffolio/generate)**, keep the copy private, add one token, and the daily workflow does the rest: [Setup](#setup) · [Live dashboard](https://zeikar.dev/traffolio-demo/)
+
 **No traffic data collected yet.** After the first collection run, this block is replaced with your own numbers. See [Setup](#setup).
 
 Live example: daily traffic and stars of [zeikar/traffolio](https://github.com/zeikar/traffolio), collected by Traffolio in public mode in [zeikar/traffolio-demo](https://github.com/zeikar/traffolio-demo).
