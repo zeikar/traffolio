@@ -81,11 +81,11 @@ Options go after `--`, for example `npm run dashboard -- --out ~/traffic.html`:
 
 - `--data <dir>`: the Traffolio repository to read, the directory that contains `data/` (default: the current directory)
 - `--out <file>`: where to write the page (default: `dashboard.html` in that directory)
-- `--public`: build the published variant, without the local path and follower counts; refused if `data/index.json` lists a private repository (see [GitHub Pages dashboard](docs/public-mode.md#github-pages-dashboard))
+- `--public`: build the published variant, without the local path and follower counts; refused if `data/index.json` lists a private repository (see [GitHub Pages dashboard](docs/public-mode.md#github-pages-dashboard)). It also reads the optional `GA_ID`, `CREDIT_NAME` and `CREDIT_URL` environment variables ([Analytics and a credit line](docs/public-mode.md#analytics-and-a-credit-line))
 
 It also shows star history (cumulative stars and new stars per period), your follower count over time, the latest top referrers and pages, and release downloads per release with a daily-downloads chart; `#repo=<repo_id>` at the end of the file URL opens one repository directly.
 
-It is a single HTML file with no external resources, so the data never leaves your machine. Don't publish it with GitHub Pages from a private Traffolio repository: on a personal account a Pages site is always public, even from a private repository. A public-mode repository can publish the same dashboard; see [GitHub Pages dashboard](docs/public-mode.md#github-pages-dashboard). `dashboard.html` is git-ignored because it contains your traffic data; don't commit or publish it.
+It is a single HTML file with no external resources, so the data never leaves your machine. Don't publish it with GitHub Pages from a private Traffolio repository: on a personal account a Pages site is always public, even from a private repository. A public-mode repository can publish the same dashboard (optionally with analytics); see [GitHub Pages dashboard](docs/public-mode.md#github-pages-dashboard). `dashboard.html` is git-ignored because it contains your traffic data; don't commit or publish it.
 
 ## Security
 
@@ -97,7 +97,7 @@ What every failure looks like, and the permissions in detail: [Security and perm
 
 ## Public mode
 
-`public_mode: true` lets a **public** Traffolio repository publish the traffic of selected public repositories on purpose, for example as a demo; its charts can be [embedded in other READMEs](docs/public-mode.md#embed-a-chart-in-another-readme), and with `pages: true` it also publishes the dashboard to GitHub Pages. Private repositories are never selected, and everything it produces, including Actions logs, is public. Read [Public mode](docs/public-mode.md) before turning it on.
+`public_mode: true` lets a **public** Traffolio repository publish the traffic of selected public repositories on purpose, for example as a demo; its charts can be [embedded in other READMEs](docs/public-mode.md#embed-a-chart-in-another-readme), and with `pages: true` it also publishes the dashboard to GitHub Pages, optionally with Google Analytics and a credit line set by repository variables. Private repositories are never selected, and everything it produces, including Actions logs, is public. Read [Public mode](docs/public-mode.md) before turning it on.
 
 ## Configuration
 
