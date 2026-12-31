@@ -65,7 +65,7 @@ Secrets are not copied when a repository is created from a template. The schedul
 
 ## Local dashboard
 
-The README shows a summary. For a daily Views chart and a daily Clones chart (with unique visitors and cloners when one repository is selected), period switching (7 / 30 / 90 days / all) and sorting, generate a local dashboard from a clone of your Traffolio repository:
+The README shows a summary. For a daily Views chart and a daily Clones chart (with unique visitors and cloners when one repository is selected), period switching (7 / 30 / 90 days / 1 year / all) and sorting, generate a local dashboard from a clone of your Traffolio repository:
 
 ![The local dashboard with sample data: summary cards and daily Views and Clones charts over 90 days](docs/dashboard.png)
 
@@ -81,7 +81,7 @@ Options go after `--`, for example `npm run dashboard -- --out ~/traffic.html`:
 
 - `--data <dir>`: the Traffolio repository to read, the directory that contains `data/` (default: the current directory)
 - `--out <file>`: where to write the page (default: `dashboard.html` in that directory)
-- `--public`: build the published variant, without the local path and follower counts; refused if `data/index.json` lists a private repository (see [GitHub Pages dashboard](docs/public-mode.md#github-pages-dashboard)). It also reads the optional `GA_ID`, `CREDIT_NAME` and `CREDIT_URL` environment variables ([Analytics and a credit line](docs/public-mode.md#analytics-and-a-credit-line))
+- `--public`: build the published variant, without the local path and follower counts, and with an **Embed** button when built by the workflow; refused if `data/index.json` lists a private repository (see [GitHub Pages dashboard](docs/public-mode.md#github-pages-dashboard)). It also reads the optional `GA_ID`, `CREDIT_NAME` and `CREDIT_URL` environment variables ([Analytics and a credit line](docs/public-mode.md#analytics-and-a-credit-line))
 
 It also shows star history (cumulative stars and new stars per period), your follower count over time, the latest top referrers and pages, and release downloads per release with a daily-downloads chart; `#repo=<repo_id>` at the end of the file URL opens one repository directly.
 
